@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-conversion-duplicates"
+version = "1.0.0"
+description = "Find repeated offline conversions and order IDs by comparing two local CSV files."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Nam Tran"}]
+keywords = ["offline conversions", "google ads", "gclid", "csv", "duplicates"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://nam-tran.de/tracking-beratung/"
+Repository = "https://github.com/tranpfm-a11y/offline-conversion-duplicates"
+
+[project.scripts]
+offline-conversion-duplicates = "offline_conversion_duplicates:main"
+
+[tool.setuptools]
+py-modules = ["offline_conversion_duplicates"]
