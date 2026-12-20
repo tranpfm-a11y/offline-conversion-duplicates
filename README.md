@@ -129,4 +129,6 @@ Die bestätigte Datei steht im Aufruf zuerst. Links erscheinen die Zeilennummern
 der neuen Datei mit gleicher Klick-ID, Aktion und UTC-Zeit. Rechts stehen die
 Zeilennummern mit wiederholter Order-ID je Aktion. Die Daten bleiben lokal.
 
+Nam Tran can help you check for duplicate offline conversions.
+
 [Nam Tran · Tracking-Beratung](https://nam-tran.de/tracking-beratung/) · MIT
