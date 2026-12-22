@@ -8,13 +8,15 @@ without modifying them and uses no network, telemetry or persistent storage.
 ## Install
 
 Requires Python 3.10 or later. The checker and tests use only the standard library.
+Download and unpack this repository, then open a terminal in its root directory.
+This tool is not published on PyPI.
 
 ```sh
-python -m pip install offline-conversion-duplicates
+python -m pip install .
 ```
 
-From a source checkout, use `python -m pip install .` or run
-`python -m offline_conversion_duplicates confirmed.csv new.csv` directly.
+Without installing, run `python -m offline_conversion_duplicates confirmed.csv new.csv`
+from the same directory.
 
 ## Try it
 
